@@ -200,7 +200,7 @@ npx skills add <owner/repo>
 
 For example:
 ```bash
-npx skills add v2nic/agentskills
+npx skills add agentskills/agentskills
 ```
 
 This will install the skill-specification skill from this repository.
